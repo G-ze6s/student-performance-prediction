@@ -1,4 +1,4 @@
-# Student Mathematics Performance Prediction
+# Student Performance Prediction
 
 An end-to-end regression project that estimates a student's final Mathematics grade (`G3`, 0–20) from student, family, and school context. The primary model deliberately excludes `G1` and `G2`, the earlier period grades, so the interface represents an early prediction use case.
 
