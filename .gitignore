@@ -1,0 +1,10 @@
+.venv/
+venv/
+.tmp/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+outputs/*.png
+outputs/metrics.json
+models/*.pkl
+*.log
